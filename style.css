@@ -1,0 +1,44 @@
+body {
+    background: linear-gradient(red, blue);
+}
+h1 {
+    color: white;
+    font-family: Sekuya, sans-serif;
+    margin-left: 350px;
+    text-shadow: 5px 5px 10px black;
+}    
+p {
+    color: white;
+    font-family: Sekuya, sans-serif;
+    margin-left: 40px;
+    text-shadow: 5px 5px 10px black
+}
+#p1 {
+    color: yellow;
+    font-family: Sekuya, sans-serif;
+    margin-left: 400px;
+}
+#p2 {
+    color: skyblue;
+    font-family: Sekuya, sans-serif;
+    margin-left: 400px;
+}
+img {
+    border: 5px solid black;
+    border-radius: 10px;
+    margin-left: 400px;
+}
+video {
+    border: 5px solid black;
+    border-radius: 10px;
+}
+hr{
+    border: 2px solid white;
+}
+a:link {
+    color: white;
+}
+form {
+    margin-left: 400px;
+    color: white;
+}
